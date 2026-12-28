@@ -1,0 +1,35 @@
+// C++ code
+//
+int mavi = 3;
+int kirmizi = 5;
+int yesil = 6;
+void setup()
+{
+  pinMode(mavi, OUTPUT);  pinMode(kirmizi, OUTPUT);
+  pinMode(yesil, OUTPUT);
+
+}
+
+void loop()
+{
+  int mpot = analogRead(A0);
+  int kpot = analogRead(A1);
+  int ypot = analogRead(A2);
+
+  int mdeger = map(mpot,0,1023,0,255);
+  
+  analogWrite(mavi,mdeger);
+  
+  /*
+  for(int i = 0; i<= 255;i=i+5)
+  {
+  analogWrite(mavi,i);
+    delay(100);
+  }
+  for(int i = 255; i>= 0;i=i-5)
+  {
+  analogWrite(mavi,i);
+    delay(100);
+  }*/
+  
+}
